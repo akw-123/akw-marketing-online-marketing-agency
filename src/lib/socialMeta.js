@@ -3,7 +3,7 @@ import { CANONICAL_ORIGIN, canonicalPath } from "./canonicalPath.js";
 export const OG_SITE_NAME = "AKW Marketing";
 
 /** Existing public asset. Blog posts ship with an empty cover_image_url. */
-export const DEFAULT_OG_IMAGE = `${CANONICAL_ORIGIN}/assets/hero-1570675559675.jpeg`;
+export const DEFAULT_OG_IMAGE = `${CANONICAL_ORIGIN}/assets/andre-kadjo-official.jpg`;
 
 /**
  * Blog posts are articles. Every other public route, including /blog, is a website.

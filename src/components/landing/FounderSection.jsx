@@ -34,10 +34,10 @@ export default function FounderSection() {
           </div>
           <div className="order-1 md:order-2">
             <img
-              src="/assets/hero-1570675559675.jpeg"
+              src="/assets/andre-kadjo-official.jpg"
               alt="Andre Kadjo, founder of AKW Marketing"
-              width="400"
-              height="400"
+              width="1024"
+              height="1024"
               className="w-full max-w-sm mx-auto rounded-2xl shadow-sm"
             />
           </div>

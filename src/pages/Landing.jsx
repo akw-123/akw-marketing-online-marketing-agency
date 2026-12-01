@@ -16,7 +16,7 @@ const team = [
   {
     name: "Andre Kadjo",
     role: "Founder & CEO",
-    img: "/assets/hero-1570675559675.jpeg",
+    img: "/assets/andre-kadjo-official.jpg",
   },
 ];
 
