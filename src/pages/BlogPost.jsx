@@ -98,11 +98,11 @@ export default function BlogPostPage() {
               </div>
 
               {post.cover_image_url && (
-                <div className="rounded-2xl overflow-hidden mb-10">
+                <div className="rounded-2xl overflow-hidden mb-10 aspect-[16/9]">
                   <img
                     src={post.cover_image_url}
                     alt={post.title}
-                    className="w-full object-cover"
+                    className="w-full h-full object-cover object-[50%_25%]"
                   />
                 </div>
               )}
