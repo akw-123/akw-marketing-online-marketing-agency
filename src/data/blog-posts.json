@@ -4,6 +4,42 @@
   "unavailableReason": null,
   "posts": [
     {
+      "id": "9f0de38a17c73189b1db7ba8",
+      "title": "Someone Told You to Ignore Google. Ask What They Sell.",
+      "slug": "ignore-google-rank-on-ai",
+      "excerpt": "AI tools quote pages that already rank on Google. Here is the order to do it in.",
+      "content": "Hi,\n\nSomeone told you to ignore Google and only chase AI. I almost believed it.\n\nChatGPT is everywhere, so the old stuff must be dead. I get why that sounds smart. Then I looked at where the AI answers come from.\n\nAI tools read the web, and the web they read is mostly pages Google already ranks. Drop Google and you drop the source.\n\nMeanwhile your customers still search Google Maps when they are ready to hire. When the water is on the floor at 7pm, people search the map and call the first plumber that looks real.\n\nSo ask the person giving you this advice what they are selling. \"Stop doing Google\" is easy to say when you sell the other thing.\n\nNobody can promise you a spot inside an AI answer. Anyone who does is guessing.\n\nHere is what works. Rank on Google first. Then say the same things on your site in a way an AI can quote.\n\nThat means plain pages. Put your prices or price ranges on the service page. Say who the service is for and who it is not for. Write one sentence, \"We do X for Y in Z,\" and use it word for word on your site, your Google profile and every directory.\n\nCheck that you are not blocking the AI crawlers by accident. Open yoursite.com/robots.txt and look for GPTBot, ClaudeBot or PerplexityBot. If you did not put the block there on purpose, take it out.\n\nThen ask ChatGPT and Perplexity the five questions a buyer would ask. Write down whether you are named. Do it again next month.\n\nWe put all of this in a checklist. Comment \"rank\" on the reel and we will send it.\n\nTalk soon,\n\n**The AKW Marketing Team**",
+      "cover_image_url": "",
+      "category": "Local SEO",
+      "published": true,
+      "published_date": "2026-12-01",
+      "read_time_minutes": "2"
+    },
+    {
+      "id": "9eb6c552dcf1a7c7392ced05",
+      "title": "The Business Above You Might Not Exist",
+      "slug": "fake-map-listings-above-you",
+      "excerpt": "Some of the listings outranking you are a name and a pin. Three checks, and how to report them.",
+      "content": "Hi,\n\nSome of the businesses ranking above you are cheating. Not all of them. Some. I see it on every local search I run for a new client.\n\nOpen the map pack for your service in your town. Click each of the top three listings. You are looking for three things.\n\nFirst, the name. If it reads like a Google search, it is stuffed. \"Best Cheap 24/7 Emergency Plumber in Toronto\" is not a business name. Real businesses do not name themselves after the thing people type.\n\nSecond, the address. A tree company in a shopping mall. A plumber in a unit with no door. If the location makes no sense for the trade, you are looking at a rented pin, not an office.\n\nThird, the footprint. Look for anything real behind the listing. A phone number on a one-page website and nothing else is a red flag.\n\nOne red flag proves nothing. Two or three on the same listing and it is probably not a real local business.\n\nYou can report it. Open the listing in Google Maps, click \"Suggest an edit\", and choose \"Place is not here\" or \"Closed\". Attach one photo and a short explanation. It takes two minutes.\n\nGoogle decides what to do with the report, and it does not always act. Do it anyway. Nobody reported the listing above you, which is part of why it is still there.\n\nIf your own listing is real and still not ranking, fix the basics. The right category, your real services, real photos and one clear address or service area.\n\nWe wrote the exact steps down. Comment \"cheating\" on the reel and we will send them.\n\nTalk soon,\n\n**The AKW Marketing Team**",
+      "cover_image_url": "",
+      "category": "Local SEO",
+      "published": true,
+      "published_date": "2026-12-01",
+      "read_time_minutes": "2"
+    },
+    {
+      "id": "db45b530a52f02e8784b5fbb",
+      "title": "Google Ads Changed Again. Check These Three Things.",
+      "slug": "google-ads-changed-again-check-these",
+      "excerpt": "Three recent Google Ads changes that can move your budget and your cost per lead without telling you.",
+      "content": "Hi,\n\nGoogle does not send a memo when it changes your account. You find out when the numbers move.\n\nThree changes worth checking this week.\n\nOne. As of September, Google upgraded old settings to AI Max. If you had campaign-level broad match or automatically created assets switched on, Google moved those campaigns over without asking. Open each Search campaign and find the AI Max setting. Did you turn it on? If not, Google is spending your budget the way Google wants.\n\nTwo. The newest Google Ads Editor switches three things on for you: AI Max, text asset automation and final URL expansion. The last one means Google can send your traffic to pages you never approved. I turn final URL expansion off before any campaign goes live. Turn off the ones you did not choose.\n\nThree. Target-based bidding behaves differently. It used to be that beating your own target made Google ignore it. Now if your target is $10 and you are actually paying $5, Google moves you back up toward $10. Your cost per lead creeps up over weeks and nothing alerts you.\n\nGoogle is just optimizing Google.\n\nOnce a week, spend five minutes. Open the change history and look for anything you did not make. Check the three settings above on each campaign. Compare your target cost per lead with what you actually pay. Look at which pages your ads landed on.\n\nWe put this into a one-page list with what each change can do to your numbers. Comment \"updates\" on the reel and we will send it.\n\nTalk soon,\n\n**The AKW Marketing Team**",
+      "cover_image_url": "",
+      "category": "Advertising",
+      "published": true,
+      "published_date": "2026-12-01",
+      "read_time_minutes": "2"
+    },
+    {
       "id": "6a053ec2213812aa275074d4",
       "title": "Work-Life Balance Isn't Real",
       "slug": "work-life-balance-isnt-real",
