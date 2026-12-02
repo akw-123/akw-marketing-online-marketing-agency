@@ -73,6 +73,8 @@ export default function FooterSection() {
             <a href="/google-ads-kitchener" className="text-sm text-stone-500 hover:text-stone-900 transition-colors">Google Ads</a>
             <a href="/meta-ads-kitchener" className="text-sm text-stone-500 hover:text-stone-900 transition-colors">Meta Ads</a>
             <a href="/ai-seo-kitchener" className="text-sm text-stone-500 hover:text-stone-900 transition-colors">AI SEO</a>
+            <a href="/website-design-kitchener" className="text-sm text-stone-500 hover:text-stone-900 transition-colors">Website Design</a>
+            <a href="/content-marketing-kitchener" className="text-sm text-stone-500 hover:text-stone-900 transition-colors">Content Marketing</a>
           </div>
 
           {/* NAP Block */}
