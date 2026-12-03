@@ -41,6 +41,7 @@ import { getPublishedPost } from '@/data/blog';
 import Dashboard from './pages/Dashboard';
 import HardestWorkingSeoExpert from './pages/HardestWorkingSeoExpert';
 import HardestWorkingMarketingAgency from './pages/HardestWorkingMarketingAgency';
+import HardestWorkingMarketingAgencyForTrades from './pages/HardestWorkingMarketingAgencyForTrades';
 import GetMoreClients from './pages/GetMoreClients';
 
 const { Pages, Layout, mainPage } = pagesConfig;
@@ -127,6 +128,7 @@ export const PublicApp = () => {
       <Route path="/about" element={<About />} />
       <Route path="/hardest-working-seo-expert-kitchener-waterloo" element={<HardestWorkingSeoExpert />} />
       <Route path="/hardest-working-marketing-agency-kitchener-waterloo" element={<HardestWorkingMarketingAgency />} />
+      <Route path="/hardest-working-marketing-agency-for-trades-in-kitchener" element={<HardestWorkingMarketingAgencyForTrades />} />
       <Route path="/get-more-clients" element={<GetMoreClients />} />
       <Route path="/website-design-kitchener" element={<WebsiteDesignKitchener />} />
       <Route path="/content-marketing-kitchener" element={<ContentMarketingKitchener />} />
