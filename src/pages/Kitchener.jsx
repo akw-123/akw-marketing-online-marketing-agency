@@ -184,6 +184,9 @@ function ServicesSection() {
             </a>
           ))}
         </div>
+        <p className="text-center text-stone-500 text-base leading-relaxed mt-8 max-w-2xl mx-auto">
+          Plumbers, electricians and similar local trades can read about the <a href="/hardest-working-marketing-agency-for-trades-in-kitchener" className="text-stone-800 underline underline-offset-2 hover:text-stone-900">hardest working marketing agency for trades in Kitchener</a>.
+        </p>
       </div>
     </section>
   );

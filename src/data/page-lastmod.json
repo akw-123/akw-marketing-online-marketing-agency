@@ -1,7 +1,7 @@
 {
-  "src/pages/Home.jsx": "2026-11-15",
+  "src/pages/Home.jsx": "2026-12-03",
   "src/pages/MetaAds.jsx": "2026-11-27",
-  "src/pages/Kitchener.jsx": "2026-11-27",
+  "src/pages/Kitchener.jsx": "2026-12-03",
   "src/pages/Waterloo.jsx": "2026-11-04",
   "src/pages/Cambridge.jsx": "2026-11-27",
   "src/pages/Guelph.jsx": "2026-11-27",
@@ -18,6 +18,7 @@
   "src/pages/ContentMarketingKitchener.jsx": "2026-11-27",
   "src/pages/HardestWorkingSeoExpert.jsx": "2026-11-10",
   "src/pages/HardestWorkingMarketingAgency.jsx": "2026-11-10",
+  "src/pages/HardestWorkingMarketingAgencyForTrades.jsx": "2026-12-03",
   "src/pages/About.jsx": "2026-11-27",
   "src/pages/Blog.jsx": "2026-11-27",
   "src/pages/FreeAnalysis.jsx": "2026-11-27",

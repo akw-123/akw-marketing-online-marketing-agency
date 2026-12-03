@@ -245,6 +245,9 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-bold text-stone-900 tracking-tight">
               Everything we run for Kitchener businesses
             </h2>
+            <p className="text-stone-500 text-base leading-relaxed mt-4 max-w-2xl mx-auto">
+              For local trades, read about the <a href="/hardest-working-marketing-agency-for-trades-in-kitchener" className="text-stone-700 underline underline-offset-2 hover:text-stone-900">hardest working marketing agency for trades in Kitchener</a>.
+            </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {[

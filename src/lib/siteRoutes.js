@@ -33,6 +33,7 @@ export const SITEMAP_PAGES = [
   { loc: "/content-marketing-kitchener", source: "src/pages/ContentMarketingKitchener.jsx", priority: "0.8", changefreq: "monthly" },
   { loc: "/hardest-working-seo-expert-kitchener-waterloo", source: "src/pages/HardestWorkingSeoExpert.jsx", priority: "0.9", changefreq: "weekly" },
   { loc: "/hardest-working-marketing-agency-kitchener-waterloo", source: "src/pages/HardestWorkingMarketingAgency.jsx", priority: "0.9", changefreq: "weekly" },
+  { loc: "/hardest-working-marketing-agency-for-trades-in-kitchener", source: "src/pages/HardestWorkingMarketingAgencyForTrades.jsx", priority: "0.9", changefreq: "weekly" },
   { loc: "/about", source: "src/pages/About.jsx", priority: "0.7", changefreq: "monthly" },
   { loc: "/blog", source: "src/pages/Blog.jsx", priority: "0.8", changefreq: "weekly" },
   { loc: "/free-analysis", source: "src/pages/FreeAnalysis.jsx", priority: "0.7", changefreq: "monthly" },
